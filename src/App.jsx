@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/react";
 import { useEffect, useState } from "react";
 import "./App.css";
 
@@ -554,9 +555,10 @@ function App() {
     } = examStatus;
 
     return (
-      <div className="app">
+  <>
+    <div className="app">
 
-        <div className="container">
+      <div className="container">
 
           {/* HEADER */}
 
@@ -1138,9 +1140,11 @@ function App() {
 
           </footer>
 
-        </div>
+             </div>
+    </div>
 
-      </div>
+    <Analytics />
+  </>
     );
   }
 
@@ -1149,6 +1153,7 @@ function App() {
   // ====================================================
 
   return (
+  <>
     <div className="app">
 
       <div className="container">
@@ -1340,9 +1345,11 @@ function App() {
 
         </footer>
 
-      </div>
-
+           </div>
     </div>
+
+    <Analytics />
+  </>
   );
 }
 
